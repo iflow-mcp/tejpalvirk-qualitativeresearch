@@ -1,0 +1,180 @@
+{
+  "entities": [
+    {
+      "name": "status:planning",
+      "entityType": "status",
+      "observations": [
+        "A planning status value"
+      ]
+    },
+    {
+      "name": "status:data_collection",
+      "entityType": "status",
+      "observations": [
+        "A data_collection status value"
+      ]
+    },
+    {
+      "name": "status:analysis",
+      "entityType": "status",
+      "observations": [
+        "A analysis status value"
+      ]
+    },
+    {
+      "name": "status:writing",
+      "entityType": "status",
+      "observations": [
+        "A writing status value"
+      ]
+    },
+    {
+      "name": "status:complete",
+      "entityType": "status",
+      "observations": [
+        "A complete status value"
+      ]
+    },
+    {
+      "name": "status:scheduled",
+      "entityType": "status",
+      "observations": [
+        "A scheduled status value"
+      ]
+    },
+    {
+      "name": "status:conducted",
+      "entityType": "status",
+      "observations": [
+        "A conducted status value"
+      ]
+    },
+    {
+      "name": "status:transcribed",
+      "entityType": "status",
+      "observations": [
+        "A transcribed status value"
+      ]
+    },
+    {
+      "name": "status:coded",
+      "entityType": "status",
+      "observations": [
+        "A coded status value"
+      ]
+    },
+    {
+      "name": "status:analyzed",
+      "entityType": "status",
+      "observations": [
+        "A analyzed status value"
+      ]
+    },
+    {
+      "name": "status:planned",
+      "entityType": "status",
+      "observations": [
+        "A planned status value"
+      ]
+    },
+    {
+      "name": "status:documented",
+      "entityType": "status",
+      "observations": [
+        "A documented status value"
+      ]
+    },
+    {
+      "name": "status:initial",
+      "entityType": "status",
+      "observations": [
+        "A initial status value"
+      ]
+    },
+    {
+      "name": "status:revised",
+      "entityType": "status",
+      "observations": [
+        "A revised status value"
+      ]
+    },
+    {
+      "name": "status:final",
+      "entityType": "status",
+      "observations": [
+        "A final status value"
+      ]
+    },
+    {
+      "name": "status:emerging",
+      "entityType": "status",
+      "observations": [
+        "A emerging status value"
+      ]
+    },
+    {
+      "name": "status:developing",
+      "entityType": "status",
+      "observations": [
+        "A developing status value"
+      ]
+    },
+    {
+      "name": "status:established",
+      "entityType": "status",
+      "observations": [
+        "A established status value"
+      ]
+    },
+    {
+      "name": "status:preliminary",
+      "entityType": "status",
+      "observations": [
+        "A preliminary status value"
+      ]
+    },
+    {
+      "name": "status:draft",
+      "entityType": "status",
+      "observations": [
+        "A draft status value"
+      ]
+    },
+    {
+      "name": "status:active",
+      "entityType": "status",
+      "observations": [
+        "A active status value"
+      ]
+    },
+    {
+      "name": "status:in_progress",
+      "entityType": "status",
+      "observations": [
+        "A in_progress status value"
+      ]
+    },
+    {
+      "name": "status:not_started",
+      "entityType": "status",
+      "observations": [
+        "A not_started status value"
+      ]
+    },
+    {
+      "name": "priority:high",
+      "entityType": "priority",
+      "observations": [
+        "A high priority value"
+      ]
+    },
+    {
+      "name": "priority:low",
+      "entityType": "priority",
+      "observations": [
+        "A low priority value"
+      ]
+    }
+  ],
+  "relations": []
+}
